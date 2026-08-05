@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visit &amp; Contact — Contour Coffee</title>
+<meta name="description" content="Visit the Contour Coffee roastery, check our hours, or send us a message.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="logo">Contour<span>.</span></a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Process</a></li>
+      <li><a href="contact.html" aria-current="page">Visit</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap" style="padding-top: clamp(2rem, 5vw, 3.5rem);">
+    <p class="eyebrow">Visit &amp; contact</p>
+    <h1 style="max-width: 20ch; font-size: clamp(2rem, 4.4vw, 3rem);">Come cup with us, or just say hello.</h1>
+  </section>
+
+  <section class="wrap">
+    <div class="two-col">
+      <div class="info-card">
+        <span class="eyebrow">Roastery &amp; tasting bar</span>
+        <h3>14 Krishna Nagar Road, Mathura, UP</h3>
+        <div class="hours-row"><span>Mon – Fri</span><span>8:00am – 5:00pm</span></div>
+        <div class="hours-row"><span>Saturday</span><span>9:00am – 4:00pm</span></div>
+        <div class="hours-row"><span>Sunday</span><span>Closed</span></div>
+        <p style="margin-top:1rem; color: var(--brown);">Open cuppings every Thursday at 9am — no booking required, but a message helps us set enough cups.</p>
+      </div>
+
+      <form id="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+          <span class="field-error" id="name-error"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+          <span class="field-error" id="email-error"></span>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+          <span class="field-error" id="message-error"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <div class="form-status" id="form-status" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <section class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Before you ask</p>
+      <h2>A few common questions</h2>
+    </div>
+    <div>
+      <details class="faq-item">
+        <summary>Do you sell wholesale or just retail bags?</summary>
+        <p>Both. We supply roast curves along with wholesale orders so café teams can dial in their own brew recipes against them — email us for a wholesale sheet.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I see the roast log for a bag I bought?</summary>
+        <p>Yes — every bag has a lot number on the base. Send it to us and we'll share the exact curve, cupping notes, and roast date.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you ship outside Mathura?</summary>
+        <p>We ship across India within 48 hours of roasting. Message us your pincode and we'll confirm delivery times.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is the Thursday cupping really free?</summary>
+        <p>Yes. We ask that you message ahead so we roast and rest enough of each lot in time, but there's no charge and no obligation to buy.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>© 2026 Contour Coffee Roasters</p>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Process</a></li>
+      <li><a href="contact.html">Visit</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

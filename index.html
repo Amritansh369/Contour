@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contour Coffee — Small-batch roasting, plotted by hand</title>
+<meta name="description" content="Contour Coffee roasts small batches of single-origin coffee, charting every roast curve so you know exactly what's in the cup.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="logo">Contour<span>.</span></a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="about.html">Process</a></li>
+      <li><a href="contact.html">Visit</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Small-batch roastery — Mathura</p>
+      <h1>Every batch, <em>plotted</em> before it's poured.</h1>
+      <p class="lede">We roast in 12kg batches and chart the full time-and-temperature curve for each one — so a coffee that tastes right this month tastes right again next month.</p>
+      <div class="hero-ctas">
+        <a href="contact.html" class="btn btn-primary">Visit the roastery</a>
+        <a href="about.html" class="btn btn-ghost">See our process</a>
+      </div>
+    </div>
+
+    <div class="curve-card">
+      <div class="curve-head">
+        <h3>Roast log — Lot 214, Yirgacheffe</h3>
+        <span class="live-tag">● logged today</span>
+      </div>
+      <svg id="roast-curve" viewBox="0 0 460 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Roast curve chart showing temperature rising over time from charge to drop">
+        <g class="curve-grid">
+          <line x1="40" y1="60" x2="440" y2="60"></line>
+          <line x1="40" y1="120" x2="440" y2="120"></line>
+          <line x1="40" y1="180" x2="440" y2="180"></line>
+          <line x1="40" y1="240" x2="440" y2="240"></line>
+          <line x1="40" y1="20" x2="40" y2="240"></line>
+        </g>
+        <text x="8" y="26" class="curve-axis-label">430°F</text>
+        <text x="8" y="124" class="curve-axis-label">290°F</text>
+        <text x="8" y="244" class="curve-axis-label">150°F</text>
+        <text x="40" y="262" class="curve-axis-label">0:00</text>
+        <text x="415" y="262" class="curve-axis-label">10:00</text>
+
+        <path class="roast-path" d="M40,60 C90,140 120,190 150,196 C220,206 280,150 340,90 C380,55 410,40 430,35" />
+
+        <g class="curve-marker" style="animation-delay:0.4s">
+          <circle cx="40" cy="60" r="4"></circle>
+          <text x="48" y="52">CHARGE · 380°F</text>
+        </g>
+        <g class="curve-marker" style="animation-delay:1.0s">
+          <circle cx="150" cy="196" r="4"></circle>
+          <text x="112" y="216">TURN · 2:05</text>
+        </g>
+        <g class="curve-marker" style="animation-delay:1.7s">
+          <circle cx="340" cy="90" r="4"></circle>
+          <text x="300" y="78">1ST CRACK · 8:40</text>
+        </g>
+        <g class="curve-marker" style="animation-delay:2.2s">
+          <circle cx="430" cy="35" r="4"></circle>
+          <text x="330" y="24">DROP · 10:15 / 410°F</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <section class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">On the bar this week</p>
+      <h2>Three origins, three curves</h2>
+    </div>
+    <div class="bean-grid">
+      <article class="bean-card">
+        <div>
+          <span class="origin-tag">Ethiopia</span>
+          <h3>Yirgacheffe, Lot 214</h3>
+        </div>
+        <div class="stat-row"><span>Altitude</span><span>1,950m</span></div>
+        <div class="stat-row"><span>Process</span><span>Washed</span></div>
+        <div class="stat-row"><span>Roast peak</span><span>410°F</span></div>
+        <div class="stat-row"><span>Notes</span><span>Bergamot, jasmine</span></div>
+      </article>
+      <article class="bean-card">
+        <div>
+          <span class="origin-tag">Colombia</span>
+          <h3>Huila, Finca El Mirador</h3>
+        </div>
+        <div class="stat-row"><span>Altitude</span><span>1,700m</span></div>
+        <div class="stat-row"><span>Process</span><span>Honey</span></div>
+        <div class="stat-row"><span>Roast peak</span><span>404°F</span></div>
+        <div class="stat-row"><span>Notes</span><span>Panela, red apple</span></div>
+      </article>
+      <article class="bean-card">
+        <div>
+          <span class="origin-tag">Sumatra</span>
+          <h3>Aceh, Gayo Highlands</h3>
+        </div>
+        <div class="stat-row"><span>Altitude</span><span>1,300m</span></div>
+        <div class="stat-row"><span>Process</span><span>Wet-hulled</span></div>
+        <div class="stat-row"><span>Roast peak</span><span>418°F</span></div>
+        <div class="stat-row"><span>Notes</span><span>Cedar, dark cherry</span></div>
+      </article>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <section class="wrap">
+    <div class="two-col">
+      <div>
+        <p class="eyebrow">Why we chart every batch</p>
+        <h2>Consistency isn't a house blend. It's a habit.</h2>
+        <p>Green coffee changes with every harvest — density shifts, moisture shifts, and a curve that worked in March can scorch a bean in October. So we don't roast from memory. We roast from the log.</p>
+        <blockquote class="quote-block">"If we can't show you the curve, we haven't earned your trust in the cup."</blockquote>
+      </div>
+      <div class="info-card">
+        <span class="eyebrow">This week's cupping</span>
+        <h3>Thursday, 9:00am</h3>
+        <p>Open cupping at the roastery — taste three lots side by side against last month's curves and tell us what you notice.</p>
+        <a href="contact.html" class="btn btn-primary" style="margin-top:0.8rem;">Reserve a seat</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>© 2026 Contour Coffee Roasters</p>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Process</a></li>
+      <li><a href="contact.html">Visit</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
